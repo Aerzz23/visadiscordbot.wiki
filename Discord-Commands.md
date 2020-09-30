@@ -10,4 +10,4 @@ Input:
 @VisaBot NewEvent 20200930 18:00 smash smashbros true 60
 
 ```
-
+![NewEvent Example](https://user-images.githubusercontent.com/7549838/94628691-8abfdd80-02b8-11eb-8639-9ae09685fff2.PNG)
