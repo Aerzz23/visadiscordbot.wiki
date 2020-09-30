@@ -6,6 +6,7 @@ Example:
 
 ```text
 
+Input:
 @VisaBot NewEvent 20200930 18:00 smash smashbros true 60
 
 ```
